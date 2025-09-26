@@ -1,4 +1,5 @@
-# **Soul of Bangladesh** - Software Requirement Specification (v1.0)
+# **Software Requirement Specification (SRS)**
+## **Soul Of Bangladesh (v1.0)**
 
 **Course Code:** ICE-4102  
 **Course Title:** Software Testing and Maintenance Lab  
@@ -14,241 +15,391 @@
 - Dr. Md. Musfique Anwar, Professor, CSE, JU  
 - Md. Sazzadul Islam Prottasha, Lecturer, ICT, BUP  
 
-**Date:** 16 September 2025
+**Department:** Information and Communication Engineering  
+**University:** Bangladesh University of Professionals, Dhaka, Bangladesh  
+
+**Date:** 16 September 2025  
+
+---
+
+## **Contents**
+1. [Revision History](#revision-history)  
+2. [Introduction](#introduction)  
+    - Purpose  
+    - Intended Audience  
+    - Intended Use  
+    - Product Scope  
+    - Risk Definitions  
+3. [Overall Description](#overall-description)  
+    - User Classes and Characteristics  
+    - User Needs  
+    - Operating Environment  
+    - Constraints  
+    - Assumptions and Dependencies  
+4. [Requirements](#requirements)  
+    - Functional Requirements  
+    - Non-Functional Requirements  
+5. [Appendix A: Glossary](#appendix-a-glossary)  
 
 ---
 
 ## **Revision History**
-| Version | Date       | Description of Change                | Author |
-|---------|------------|------------------------------------|--------|
-| 1.0     | Sept 2025  | Initial Draft                       | Ameer, Labo |
-| 1.1     | Sept 2025  | Added Chapter 2 content             | Sunehra Tabas |
-| 1.2     | Sept 2025  | Updated Chapter 3 functional requirements | Rabeya Islam R |
-| 1.3     | Sept 2025  | Final review                        | Nasrat, Aurnab, Rima, Sun |
+| Revision | Date | Description | Author |
+|----------|------|-------------|--------|
+| 1.0 | 10 Sept 2025 | Initial Draft | Ameer, Labonno |
+| 1.1 | 12 Sept 2025 | Added Chapter 2 content | Sunehra Tabassum |
+| 1.2 | 14 Sept 2025 | Updated Chapter 3 functional requirements | Rabeya Islam Rima |
+| 1.3 | 16 Sept 2025 | Final review | Nasrat, Aurnab, Rima, Sunehra, Labonno |
 
 ---
 
-## **1. Introduction**
+## **Introduction**
 
 ### **1.1 Purpose**
-The purpose of the **Soul of Bangladesh** project is to provide a dynamic digital platform that showcases and preserves the rich cultural heritage, traditions, and identity of Bangladesh...
+The **Soul of Bangladesh** project provides a dynamic digital platform showcasing the rich cultural heritage, traditions, and identity of Bangladesh. It serves as a knowledge hub where users can explore **history, education, heritage sites, food, rivers, bridges, sports, seasons, and festivals**. The system encourages **cultural pride** and ensures global audiences understand Bangladesh's roots.
 
 ### **1.2 Intended Audience**
-- **System Administrators:** Manage content, accessibility, and security.  
-- **Developers:** Implement features and maintain smooth user experience.  
-- **Project Managers:** Monitor progress and ensure cultural accuracy.  
-- **Testers/QA Team:** Verify usability and content accuracy.  
-- **General Users / Visitors:** Explore culture interactively.  
-- **Researchers/Educators:** Use platform for study and research.  
-- **Documentation Writers/Trainers:** Create guides and tutorials.
+- **System Administrators:** Manage platform, content updates, and ensure accessibility.  
+- **Developers:** Implement interactive features, responsive design, and smooth UX.  
+- **Project Managers:** Monitor progress, allocate resources, and ensure project goals.  
+- **Testers/QA Team:** Verify usability and validate content accuracy.  
+- **General Users / Visitors:** Explore Bangladesh’s culture, history, and traditions.  
+- **Researchers / Educators:** Use platform as academic or cultural resource.  
+- **Documentation Writers / Trainers:** Prepare guides and tutorials for platform management.  
 
 ### **1.3 Intended Use**
-- **System Administrators:** Manage content, security, and accessibility.  
+- **System Administrators:** Manage content, security, and performance.  
 - **Developers:** Build interactive, multilingual, mobile-friendly features.  
-- **Project Managers:** Allocate resources, oversee validation.  
-- **General Users / Visitors:** Explore cultural content.  
-- **Testers/QA Team:** Verify multimedia and navigation.  
-- **Researchers/Educators:** Use platform for academic purposes.  
-- **Documentation Writers/Trainers:** Prepare management guides.
+- **Project Managers:** Plan development stages and collaborate with experts.  
+- **General Users / Visitors:** Explore and interact with cultural content.  
+- **QA Team:** Test usability and content accuracy.  
+- **Researchers / Educators:** Use platform for research and education.  
+- **Documentation Writers / Trainers:** Create manuals and tutorials.  
 
 ### **1.4 Product Scope**
 - **Purpose:** Digitally preserve and promote Bangladesh’s culture.  
-- **Benefits & Objectives:** Cultural preservation, global promotion, educational resource, tourism support, interactive engagement.  
-- **Alignment with National & Global Goals:** Supports SDG 4, SDG 8, SDG 11.  
-- **Relation to National Strategies:** Digital heritage preservation, education, research, tourism support.
+- **Benefits and Objectives:**  
+  - Cultural Preservation  
+  - Global Promotion  
+  - Educational Resource  
+  - Tourism Support  
+  - Interactive Engagement  
+- **Alignment with National & Global Goals:** Supports SDG4 (Quality Education), SDG8 (Sustainable Tourism), and SDG11 (Cultural Preservation).  
+- **Relation to National Strategies:** Supports digital heritage preservation, global awareness, educational resources, and tourism promotion.  
 
 ### **1.5 Risk Definitions**
-- **Data Security Risk:** Unauthorized access or misuse of multimedia resources.  
-- **System Downtime:** Server failures disrupting access.  
-- **User Adoption Risk:** Platform not engaging enough.  
-- **Data Accuracy Risk:** Incorrect cultural information.  
-- **Regulatory Compliance Risk:** Copyright/data-sharing issues.
+- **Data Security Risk:** Unauthorized access could harm credibility. Mitigated by access control and secure hosting.  
+- **System Downtime:** Crashes disrupt access. Mitigated by backups and monitoring.  
+- **User Adoption Risk:** Non-engaging platform may lose audience. Mitigated by interactive UI and updates.  
+- **Data Accuracy Risk:** Incorrect info harms authenticity. Mitigated by expert validation.  
+- **Regulatory Compliance Risk:** Must follow copyright and cultural ethics policies.  
 
 ---
 
-## **2. Overall Description**
+## **Overall Description**
 
 ### **2.1 User Classes and Characteristics**
-- **Administrators:** Full system control, medium-high proficiency.  
-- **Content Contributors / Cultural Experts:** Limited access to sections, basic-medium proficiency.  
-- **General Users / Visitors:** Read-only with limited interaction, basic proficiency.  
-- **Researchers / Educators:** Read-only, medium proficiency.  
-- **Voting Panel Participants:** Voting only, basic proficiency.
+- **Administrators:** Full system control, monitor content, engagement metrics.  
+- **Content Contributors / Experts:** Add/update cultural, historical, political content.  
+- **General Users / Visitors:** Read-only with limited interactions (voting).  
+- **Researchers / Educators:** Read-only access for academic research.  
+- **Voting Panel Participants:** Can vote securely, limited to voting functionality.  
 
 ### **2.2 User Needs**
-- **Administrators:** Manage all content, monitor voting, track analytics.  
-- **Content Contributors:** Create/verify content, moderate user feedback.  
-- **General Users:** Browse content, vote, submit feedback.  
-- **Researchers:** Access historical data, generate reports.  
-- **Voting Participants:** Vote securely, track outcomes.
+- **Administrators:** Manage content, monitor voting, track analytics.  
+- **Content Contributors / Experts:** Maintain accurate content, moderate contributions.  
+- **General Users / Visitors:** Browse content, participate in voting, submit feedback.  
+- **Researchers / Educators:** Generate reports, summarize historical/political data.  
+- **Voting Panel Participants:** Securely cast votes, receive notifications.  
 
 ### **2.3 Operating Environment**
-- **Hardware:** Desktop (i5/8GB), Laptop (i3/4GB), Mobile devices.  
-- **OS:** Windows 10/11, macOS 10.15+, Linux Ubuntu 20.04+, Android/iOS.  
-- **Software Components:** XAMPP, modern browsers, IDEs (VS Code, PHPStorm).  
-- **Database Compatibility:** MySQL 8.0.  
-- **Mobile Access:** Requires live deployment for full access.  
-- **Interoperability:** Accessible via modern web browsers.
+- **Hardware:** PCs, laptops, smartphones/tablets.  
+- **OS:** Windows 10/11, macOS Catalina+, Ubuntu 20.04+, Android/iOS.  
+- **Software:** XAMPP, modern browsers, VS Code/PHPStorm.  
+- **Database:** MySQL 8.0  
+- **Mobile Access:** Full access via live server; testing via local IP possible.  
+- **Interoperability:** Accessible via modern browsers across devices.  
 
 ### **2.4 Constraints**
-- Content accuracy, voting integrity, resource limits, connectivity, scalability, technology stack.
+- Content must be verified by experts.  
+- Voting integrity ensured (one vote per user).  
+- Multimedia optimized for performance.  
+- Stable internet required for interactive sections.  
+- Scalable to include new categories and content.  
+- Technology stack: PHP, HTML, CSS, JS, MySQL.  
 
-### **2.5 Assumptions & Dependencies**
-- Users have access to devices, basic digital literacy.  
-- Timely content updates by contributors.  
-- Stable regulatory policies and infrastructure.
-
----
-
-# Chapter 3: Requirements
-
-## 3.1 Functional Requirements
-
-### 3.1.1 User Access and Authentication
-- **User Story 1:** As a new user, I want to register using my email and name, so that I can securely access the system.  
-  - **Success:**
-    - System validates email format and ensures name is not empty.
-    - Account successfully created in the database.
-    - Verification email is sent with a secure activation link.
-    - User receives confirmation of successful registration.
-  - **Failure:**
-    - Registration blocked if email or name is missing.
-    - Duplicate email detection prevents account creation.
-    - Expired or malformed verification links trigger error notifications.
-- **User Story 2:** As a new user, I want to register using social login, so that I can access the system quickly without manual account creation.  
-  - **Success:**
-    - Social login credentials verified with the provider.
-    - Account automatically linked to the social media ID.
-    - User redirected to dashboard immediately after login.
-  - **Failure:**
-    - Invalid or revoked social credentials are rejected.
-    - Duplicate accounts prevented if email already exists.
-- **User Story 3:** As a new user, I want to receive a verification email, so that my account is secured and activated properly.  
-  - **Success:**
-    - Verification email sent successfully.
-    - Clicking the verification link confirms account activation.
-    - System notifies user of successful verification.
-  - **Failure:**
-    - Expired or invalid links block account activation.
-    - System prompts user to request a new verification email.
-
-### 3.1.2 User Login
-- **User Story 1:** As a registered user, I want to log in with my email and password, so that I can securely access my dashboard.  
-  - **Success:**
-    - Credentials are verified against the database.
-    - User redirected to personalized dashboard.
-    - Session token created for secure access.
-  - **Failure:**
-    - Invalid email or password rejected.
-    - Account temporarily locked after multiple failed attempts.
-- **User Story 2:** As a registered user, I want to stay logged in, so that I don’t have to enter credentials every time I access the system.  
-  - **Success:**
-    - Persistent session established with secure cookies.
-    - Auto-login available on subsequent visits.
-  - **Failure:**
-    - Expired or invalid session forces re-login.
-    - Multiple devices triggering conflicts logged and alerted.
-- **User Story 3:** As a registered user, I want alerts after multiple failed login attempts, so that I can detect potential unauthorized access.  
-  - **Success:**
-    - System detects repeated failed attempts and notifies user via email/app.
-    - Optional CAPTCHA or temporary lockout applied to protect account.
-  - **Failure:**
-    - System fails to log repeated failed attempts → no alert sent.
-    - User remains unaware of potential attacks.
-
-### 3.1.3 Password Reset
-- **User Story 1:** Reset via email.  
-  - **Success:**
-    - System validates registered email and sends reset link.
-    - Password updated securely after user follows the link.
-    - Confirmation notification sent post-reset.
-  - **Failure:**
-    - Unregistered emails are rejected.
-    - Expired or tampered links blocked.
-    - System prompts user to retry reset if errors occur.
-- **User Story 2:** Reset via security questions.  
-  - **Success:**
-    - Security questions verified successfully.
-    - User allowed to set new password.
-    - Confirmation displayed and sent via email/app.
-  - **Failure:**
-    - Incorrect answers blocked.
-    - System prompts user to try alternative recovery method.
-- **User Story 3:** Confirmation after password change.  
-  - **Success:**
-    - Confirmation email or in-app notification delivered.
-    - User advised to log in with the new password.
-  - **Failure:**
-    - Failure to send confirmation triggers error alert.
-    - System logs issue for admin review.
-
-### 3.1.4 History Management
-- **User Story 1:** Users can view historical events chronologically.  
-- **User Story 2:** Admin can add/edit historical events with descriptions and images.  
-- **User Story 3:** Users can search and filter events by year or category.  
-
-### 3.1.5 Wars and Conflicts
-- **User Story 1:** Users can explore war timelines and key events.  
-- **User Story 2:** Admin can manage wars, battles, and related media.  
-- **User Story 3:** Users can filter wars by year or region.
-
-### 3.1.6 Prime Ministers Management
-- **User Story 1:** Users can view PM profiles, achievements, and failures.  
-- **User Story 2:** Admin can add/edit PM profiles and achievements.  
-- **User Story 3:** Users can vote or share opinions on PMs.
-
-### 3.1.7 Heritage and Natural Geography
-- **User Story 1:** Explore heritage sites with images and info.  
-- **User Story 2:** Admin can manage rivers, hills, and Sundarbans info.  
-- **User Story 3:** Users can view seasonal events and festivals.
-
-### 3.1.8 Food, Festivals, Journal/Magazine
-- **User Story 1:** Explore traditional foods with recipes.  
-- **User Story 2:** Explore festivals with dates and multimedia content.  
-- **User Story 3:** Read daily journal/magazine content.
-
-### 3.1.9 Sports and Transport
-- **User Story 1:** View traditional and modern sports.  
-- **User Story 2:** Admin manages transport infrastructure info.  
-- **User Story 3:** Users filter transport info by type.
-
-### 3.1.10 Education, Marketplace, Sponsorship
-- **User Story 1:** Explore schools, colleges, universities.  
-- **User Story 2:** Admin showcases sponsored products.  
-- **User Story 3:** Users see sponsored content alongside articles.
+### **2.5 Assumptions and Dependencies**
+- Users have access to devices and basic digital literacy.  
+- External data sources may be integrated.  
+- Regulatory policies assumed stable.  
+- Timely content updates expected.  
+- Infrastructure available for synchronization and notifications.  
 
 ---
-### **3.2 Non-Functional Requirements (NFRs)**
-- **Performance:** Pages load <3s, voting <2s.  
-- **Scalability:** Support 10k concurrent users.  
-- **Security:** Password hashing, HTTPS, role-based access.  
-- **Usability:** Intuitive, responsive interface.  
-- **Maintainability:** Modular, documented code.  
-- **Availability/Reliability:** 99% uptime.  
-- **Extensibility:** Easily add new modules and media types.
 
----
+## **Requirements**
+
+### **3.1 Functional Requirements**
+
+#### **3.1.1 User Access and System Management**
+
+**User Authentication:**  
+
+- **User Story 1:** As a new user, I want to register with my email and name so that I can securely access the system.  
+  **Success:**  
+  - Valid email format and non-empty name are checked.  
+  - Account created in database.  
+  - Verification email with secure link sent and confirmation message shown.  
+  **Failure:**  
+  - Empty email or name blocks registration.  
+  - Duplicate email rejected.  
+  - Expired or malformed verification link shows error message.  
+
+- **User Story 2:** As a user, I want to log in with my email and password so that I can access my dashboard securely.  
+  **Success:**  
+  - Credentials validated with database.  
+  - User redirected to dashboard.  
+  - Session token created for secure session.  
+  **Failure:**  
+  - Wrong credentials rejected.  
+  - Multiple failed attempts trigger temporary lockout.  
+
+- **User Story 3:** As a user, I want to stay logged in so that I don’t need to re-enter credentials each time.  
+  **Success:**  
+  - Persistent session established with cookies.  
+  - Auto-login on future visits enabled.  
+  **Failure:**  
+  - Expired session requires re-login.  
+  - Conflicting devices trigger login alert.  
+
+**Password Reset:**  
+
+- **User Story 4:** As a user, I want to reset my password via email so that I can regain access.  
+  **Success:**  
+  - System validates email.  
+  - Reset link sent.  
+  - Password updated after link followed.  
+  **Failure:**  
+  - Unregistered email rejected.  
+  - Expired link blocked.  
+
+- **User Story 5:** As a user, I want to reset my password with security questions so that I can recover my account without email.  
+  **Success:**  
+  - Security questions verified correctly.  
+  - New password set.  
+  - Confirmation sent.  
+  **Failure:**  
+  - Wrong answers rejected.  
+  - Alternative recovery suggested.  
+
+**Magazine Publication:**  
+
+- **User Story 6:** As a user, I want to read daily magazine/journal content so that I can stay informed.  
+  **Success:**  
+  - Articles displayed with media.  
+  - Comments and feedback enabled.  
+  - Notifications for new publications.  
+  **Failure:**  
+  - Missing content shows error.  
+  - Broken media replaced with placeholders.  
+
+- **User Story 7:** As an admin, I want to publish/edit/delete journal articles so that users always see updated content.  
+  **Success:**  
+  - Articles created or edited with validation.  
+  - Changes updated for all users.  
+  **Failure:**  
+  - Unauthorized edits blocked.  
+  - Invalid input rejected.  
+
+**Sponsorship Management:**  
+
+- **User Story 8:** As a user, I want to see sponsored content beside articles so that I know about campaigns.  
+  **Success:**  
+  - Sponsored info displayed clearly.  
+  - Campaign links functional.  
+  **Failure:**  
+  - Missing sponsorship hidden.  
+  - Broken links show fallback message.  
+
+- **User Story 9:** As an admin, I want to manage sponsored products so that campaigns are promoted effectively.  
+  **Success:**  
+  - Sponsored products displayed with media.  
+  - Linked to related articles.  
+  **Failure:**  
+  - Invalid or missing data rejected.  
+
+#### **3.1.2 History, Politics, Seasons, Sundarbans**
+
+**History:**  
+
+- **User Story 1:** As a user, I want to view historical events chronologically so that I can understand timelines.  
+  **Success:** Events shown with titles, dates, and descriptions.  
+  **Failure:** Missing data shows error.  
+
+- **User Story 2:** As an admin, I want to add/edit/delete history so that content is accurate.  
+  **Success:** Changes updated for all users.  
+  **Failure:** Unauthorized edits blocked.  
+
+**Politics (Prime Ministers):**  
+
+- **User Story 3:** As a user, I want to view Prime Ministers’ profiles so that I can learn their achievements and failures.  
+  **Success:** Detailed profiles displayed with policies and media.  
+  **Failure:** Missing data results in incomplete profile.  
+
+- **User Story 4:** As a user, I want to vote for PMs so that I can share opinions.  
+  **Success:** Vote submitted successfully; confirmation displayed.  
+  **Failure:** Duplicate vote blocked.  
+
+**Seasons & Sundarbans:**  
+
+- **User Story 5:** As a user, I want to explore seasonal events and festivals so that I can plan visits.  
+  **Success:** Events shown with dates; filters available.  
+  **Failure:** Invalid filter shows empty results.  
+
+- **User Story 6:** As an admin, I want to manage Sundarbans info so that users see correct environmental data.  
+  **Success:** Admin edits reflected with maps and media.  
+  **Failure:** Unauthorized edits blocked; invalid input rejected.  
+
+#### **3.1.3 Education**
+
+- **User Story 1:** As a user, I want to explore schools, colleges, and universities so that I can find institutions easily.  
+  **Success:** Institutions displayed with stats, programs, and images.  
+  **Failure:** Missing fields show error.  
+
+- **User Story 2:** As an admin, I want to update education info so that content is current.  
+  **Success:** Changes reflected instantly.  
+  **Failure:** Invalid inputs rejected.  
+
+#### **3.1.4 Culture**
+
+- **User Story 1:** As a user, I want to explore cultural programs (e.g., Putul Nach, Rabindro Joyonti, Pohela Boishakh) so that I can learn about and participate in them.  
+  **Success:** List displayed with dates, media, notifications.  
+  **Failure:** Missing data; broken media; invalid filters.  
+
+- **User Story 2:** As a user, I want to explore cultural festivals so that I can understand traditions.  
+  **Success:** Festivals displayed with dates and media.  
+  **Failure:** Missing festival data shows error.  
+
+#### **3.1.5 Rivers**
+
+- **User Story 1:** As a user, I want to explore river info so that I can understand their role in Bangladesh.  
+  **Success:** Rivers displayed with maps, data, and media.  
+  **Failure:** Missing data shows error.  
+
+- **User Story 2:** As an admin, I want to manage river info so that users see accurate updates.  
+  **Success:** Changes reflected instantly.  
+  **Failure:** Unauthorized edits blocked.  
+
+#### **3.1.6 Festivals**
+
+- **User Story 1:** As a user, I want to view upcoming festivals so that I can participate and celebrate.  
+  **Success:** Festival names, dates, locations displayed; media included; notifications/reminders available.  
+  **Failure:** Missing dates or locations; broken media.  
+
+- **User Story 2:** As an admin, I want to manage festival content so that users always have updated info.  
+  **Success:** Add/edit/delete festivals; data validated; changes reflected.  
+  **Failure:** Unauthorized edits; invalid input.  
+
+- **User Story 3:** As a user, I want to filter festivals by type so that I can find relevant events.  
+  **Success:** Filters return accurate results; multiple filters combined.  
+  **Failure:** Invalid filter returns empty list.  
+
+#### **3.1.7 Heritage and Tourist Spots**
+
+- **User Story 1:** As a user, I want to explore heritage sites so that I can learn about cultural landmarks interactively.  
+  **Success:**  
+  - Sites displayed with history, cultural background, and significance.  
+  - Media (images, videos, 3D tours) linked.  
+  - Interactive map shows locations.  
+  **Failure:**  
+  - Missing historical details show error message.  
+  - Broken links trigger fallback content.  
+
+- **User Story 2:** As a tourist, I want to explore tourist spots connected with heritage sites so that I can plan visits.  
+  **Success:**  
+  - Tourist info displayed (entry fees, hours, nearby hotels).  
+  - History background shown.  
+  - Option to bookmark and plan itineraries.  
+  **Failure:**  
+  - Missing tourist info shows incomplete display.  
+  - Invalid input prompts alternative suggestions.  
+
+- **User Story 3:** As an admin, I want to add, edit, or delete heritage and tourist spot details so that information stays correct.  
+  **Success:**  
+  - Admin updates reflected instantly.  
+  - Validation ensures complete entries.  
+  **Failure:**  
+  - Unauthorized edits blocked.  
+  - Invalid input rejected.  
+
+#### **3.1.8 Sports**
+
+- **User Story 1:** As a user, I want to view traditional and modern sports so that I can learn rules and history.  
+  **Success:**  
+  - Sports info displayed with history, rules, and media.  
+  - Searchable by type, popularity, or region.  
+  **Failure:**  
+  - Missing sports info blocks display.  
+
+- **User Story 2:** As a user, I want to learn about notable players so that I can understand their achievements.  
+  **Success:**  
+  - Player profile displayed with biography, achievements, and media.  
+  **Failure:**  
+  - Missing data shows partial profile.  
+
+#### **3.1.9 Transport**
+
+- **User Story 1:** As a user, I want to learn about transport systems so that I can plan travel.  
+  **Success:**  
+  - Transport info displayed with maps, routes, and media.  
+  **Failure:**  
+  - Missing route or schedule data shows error.  
+
+#### **3.1.10 Hills**
+
+- **User Story 1:** As a user, I want to explore hill areas so that I can plan trips.  
+  **Success:**  
+  - Hills displayed with maps.  
+  - Tourism info available.  
+  - Images and descriptions shown.  
+  **Failure:**  
+  - Missing data blocks display.  
+  - Invalid media replaced with placeholders.  
+
+### **3.2 Non-Functional Requirements**
+
+- **Performance:** Pages load <3s; multimedia streams smoothly; voting/analytics update <2s.  
+- **Scalability:** 10,000+ concurrent users; optimized queries; horizontal scaling.  
+- **Security:** Passwords hashed; HTTPS; SQLi/XSS/CSRF protections.  
+- **Usability:** Responsive, multilingual, accessible.  
+- **Maintainability:** Modular code; documented; logs maintained; normalized DB.  
+- **Availability/Reliability:** 99% uptime; redundant servers; offline caching.  
+- **Extensibility:** APIs support new modules, third-party apps, future media formats.  
 
 ## **Appendix A: Glossary**
-- **Soul of Bangladesh:** Digital cultural platform.  
-- **Admin:** Full system access user.  
-- **General User:** Visitor or registered user.  
-- **Historical Events:** Chronological events with media.  
-- **Wars & Conflicts:** Timelines with filters and media.  
-- **Prime Ministers:** Profiles, achievements, failures, voting.  
-- **Heritage Sites:** Cultural landmarks with interactive maps.  
-- **Seasons & Festivals:** Seasonal events and notifications.  
-- **Food Recipes:** Traditional dishes with instructions and media.  
+- **Soul of Bangladesh:** Platform showcasing Bangladesh’s cultural essence.  
+- **Admin:** Full system access.  
+- **General User:** Browse content, vote, interact with articles.  
+- **Historical Events:** Chronological events with descriptions/media.  
+- **Wars and Conflicts:** Wars/battles with timelines/media.  
+- **Prime Ministers:** Profiles, achievements, failures, voting functionality.  
+- **Heritage Sites:** Cultural landmarks with images/maps.  
+- **Natural Geography:** Rivers, hills, Sundarbans.  
+- **Seasons & Festivals:** Events with dates, locations, notifications.  
+- **Food Recipes:** Traditional dishes with preparation steps and media.  
 - **Journal/Magazine:** Articles with interactive features.  
-- **Sports & Transport:** Info on sports, infrastructure.  
-- **Education:** Schools, colleges, universities info.  
-- **Marketplace / Sponsored Products:** RootBD campaigns.  
-- **Voting System:** PM polls and analytics.  
+- **Sports:** Rules, history, notable players.  
+- **Transport Infrastructure:** Roads, rail, waterways info.  
+- **Education:** Schools/colleges/universities info.  
+- **Marketplace / Sponsored Products:** Products linked to campaigns.  
+- **Voting System:** Vote for PMs or polls securely.  
+- **Filter & Search:** Filter content by year, region, type.  
 - **Media Content:** Images, videos, interactive maps.  
 - **RBAC:** Role-based access control.  
-- **Responsive Interface:** Device-adaptive layout.  
+- **Responsive Web Interface:** Adapts to device screen size.  
 - **HTTPS:** Secure client-server communication.  
-- **Audit Log:** Track all admin/user actions.  
-- **Backup & Restore:** System data recovery.  
-- **Sensitive Data:** Confidential info (votes, profiles, comments).
+- **Audit Log:** Records admin/user actions.  
+- **Backup & Restore:** Saves and restores system data.  
+- **Sensitive Data:** Confidential info like votes and personal profiles.  
+
 
