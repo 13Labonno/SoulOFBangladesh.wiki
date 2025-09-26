@@ -14,7 +14,7 @@
 ---
 
 ## **Decisions**
-- The group will set and check coding standards.  
+- The group will set and check coding standards and documentation tools.  
 
 | Action | Allocated Team Member(s) | Deadline |
 |--------|-------------------------|---------|
