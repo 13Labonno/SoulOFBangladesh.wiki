@@ -16,18 +16,23 @@ Follow consistent standards in naming, indentation, and overall structure in **P
 
 
 
-Functions and Methods:
-Use PascalCase with each word starting capitalized. Function names must describe their action.
 
+
+## 1. Functions and Methods
+- Use **PascalCase**, each word starting capitalized.  
+- Function names must clearly describe their action.  
+
+```php
 function GetUserProfile() { ... }
 
 
-Classes:
+
+## Classes:
 
 class UserProfile { ... }
 
 
-Database Tables and Columns (MySQL):
+## Database Tables and Columns (MySQL):
 
 CREATE TABLE UserProfile (
     UserId INT PRIMARY KEY,
