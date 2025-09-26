@@ -263,46 +263,99 @@ The **Soul of Bangladesh** project provides a dynamic digital platform showcasin
 #### **3.1.3 Education**
 
 - **User Story 1:** As a user, I want to explore schools, colleges, and universities so that I can find institutions easily.  
-  **Success:** Institutions displayed with stats, programs, and images.  
-  **Failure:** Missing fields show error.  
+  **Success:**  
+  - Institutions displayed with names, stats, programs offered, and images.  
+  - Search and filter options work (by location, type, ranking).  
+  - Links to institution websites available.  
+  **Failure:**  
+  - Missing fields prevent display.  
+  - Broken images replaced with placeholders.  
+  - Invalid filters return empty results.  
 
-- **User Story 2:** As an admin, I want to update education info so that content is current.  
-  **Success:** Changes reflected instantly.  
-  **Failure:** Invalid inputs rejected.  
+- **User Story 2:** As an admin, I want to update education info so that content remains current and accurate.  
+  **Success:**  
+  - Admin can add, edit, or delete institution details.  
+  - Changes reflected immediately to all users.  
+  - Validation ensures complete entries (name, location, programs).  
+  **Failure:**  
+  - Unauthorized edits blocked.  
+  - Invalid or incomplete inputs rejected.  
 
 #### **3.1.4 Culture**
 
 - **User Story 1:** As a user, I want to explore cultural programs (e.g., Putul Nach, Rabindro Joyonti, Pohela Boishakh) so that I can learn about and participate in them.  
-  **Success:** List displayed with dates, media, notifications.  
-  **Failure:** Missing data; broken media; invalid filters.  
+  **Success:**  
+  - List of programs displayed with dates and times.  
+  - Photos, videos, and media attached for each program.  
+  - Notifications or reminders available for upcoming programs.  
+  - Filter by region, type, or popularity.  
+  **Failure:**  
+  - Missing program data blocks display.  
+  - Broken media replaced with placeholders.  
+  - Invalid filters return empty results.  
 
 - **User Story 2:** As a user, I want to explore cultural festivals so that I can understand traditions.  
-  **Success:** Festivals displayed with dates and media.  
-  **Failure:** Missing festival data shows error.  
+  **Success:**  
+  - Festivals displayed with dates, location, description, and media.  
+  - Option to bookmark or share festivals.  
+  - Notifications available for upcoming events.  
+  **Failure:**  
+  - Missing festival data shows error.  
+  - Broken media replaced with placeholders.  
+  - Invalid filter returns empty results.  
 
 #### **3.1.5 Rivers**
 
-- **User Story 1:** As a user, I want to explore river info so that I can understand their role in Bangladesh.  
-  **Success:** Rivers displayed with maps, data, and media.  
-  **Failure:** Missing data shows error.  
+- **User Story 1:** As a user, I want to explore river info so that I can understand their importance in Bangladesh.  
+  **Success:**  
+  - Rivers displayed with names, maps, length, tributaries, and media.  
+  - Info about historical, environmental, and economic significance included.  
+  - Option to filter rivers by region or type.  
+  **Failure:**  
+  - Missing river info blocks display.  
+  - Broken maps or images replaced with placeholders.  
+  - Invalid filters return empty results.  
 
-- **User Story 2:** As an admin, I want to manage river info so that users see accurate updates.  
-  **Success:** Changes reflected instantly.  
-  **Failure:** Unauthorized edits blocked.  
+- **User Story 2:** As an admin, I want to manage river info so that users see correct and updated data.  
+  **Success:**  
+  - Admin can add, edit, or delete river info.  
+  - Changes updated instantly for all users.  
+  - Validation ensures all required fields are filled.  
+  **Failure:**  
+  - Unauthorized edits blocked.  
+  - Invalid or incomplete inputs rejected.  
 
 #### **3.1.6 Festivals**
 
 - **User Story 1:** As a user, I want to view upcoming festivals so that I can participate and celebrate.  
-  **Success:** Festival names, dates, locations displayed; media included; notifications/reminders available.  
-  **Failure:** Missing dates or locations; broken media.  
+  **Success:**  
+  - Festival names, dates, locations, and descriptions displayed.  
+  - Media (photos, videos) attached.  
+  - Notifications or reminders available.  
+  - Option to bookmark, share, or add to personal calendar.  
+  **Failure:**  
+  - Missing dates, locations, or descriptions prevent display.  
+  - Broken media replaced with placeholders.  
+  - Invalid filter inputs return empty results.  
 
 - **User Story 2:** As an admin, I want to manage festival content so that users always have updated info.  
-  **Success:** Add/edit/delete festivals; data validated; changes reflected.  
-  **Failure:** Unauthorized edits; invalid input.  
+  **Success:**  
+  - Admin can add, edit, or delete festival entries.  
+  - Validation ensures complete data.  
+  - Changes reflected immediately for all users.  
+  **Failure:**  
+  - Unauthorized edits blocked.  
+  - Invalid or incomplete inputs rejected.  
 
-- **User Story 3:** As a user, I want to filter festivals by type so that I can find relevant events.  
-  **Success:** Filters return accurate results; multiple filters combined.  
-  **Failure:** Invalid filter returns empty list.  
+- **User Story 3:** As a user, I want to filter festivals by type (religious, national, cultural) so that I can find relevant events.  
+  **Success:**  
+  - Filters return accurate results.  
+  - Multiple filters can be combined.  
+  - Search results updated dynamically.  
+  **Failure:**  
+  - Invalid filter inputs return empty results.  
+  - System ignores unsupported filter combinations.  
+
 
 #### **3.1.7 Heritage and Tourist Spots**
 
