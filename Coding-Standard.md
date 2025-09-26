@@ -6,7 +6,7 @@ Adopting a uniform PascalCase naming convention enhances clarity and consistency
 Use PascalCase for all variable names. Choose descriptive and meaningful names.
 
 JavaScript Example:
-```html
+```js
 let FirstName = "Charlie";
 let LastName = "Morningstar";
 ```
