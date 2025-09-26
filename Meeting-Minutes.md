@@ -19,7 +19,8 @@
 | Action | Allocated Team Member(s) | Deadline |
 |--------|-------------------------|---------|
 | Create and organize Discord Channel (Coding Standard and Documentation) | Ameer Sohail Aurnab | 09-09-2025 |
-| Ensure proper documentation of the project | — | — |
+| Ensure proper documentation of the project | Labonno, Rima | 10-09-2025|
+| Ensure proper Coding Standard of the project | Nasrat | 10-09-2025|
 
 ---
 
