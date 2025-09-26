@@ -25,7 +25,7 @@ $MinimumAttendancePercentage = 75;
 
 
 
-### Functions and Methods
+ Functions and Methods
 
 Functions and methods must be named using PascalCase, where each word starts with a capital letter.
 The function name should clearly describe the action it performs.
