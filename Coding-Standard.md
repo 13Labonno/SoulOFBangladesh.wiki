@@ -18,7 +18,7 @@ $MinimumAttendancePercentage = 75;
 Functions and methods must be named using PascalCase, where each word starts with a capital letter. The name should clearly indicate the action being performed.
 
 Example:
-```
+```js
 function GetUserData() {
     // function code
 }
