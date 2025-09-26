@@ -6,6 +6,9 @@
 
 ## **Welcome to "Soul of Bangladesh" – A Cultural and Informational Website!**
 
+
+<img src="https://github.com/13Labonno/SoulOFBangladesh/blob/main/resources/AllPictures/HomePage.png?raw=true" alt="Home Page Image" width="600">
+
 ### **Team Name**
 STM_Lab_Project
 
