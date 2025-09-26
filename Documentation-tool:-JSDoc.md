@@ -1,6 +1,7 @@
 # JSDoc Documentation
-![JSDoc](/AllPictures/JSDocs.png)
- ## Introduction
+<img width="245" height="240" alt="JSDocs" src="https://github.com/user-attachments/assets/69e7731d-8217-4776-985a-5aa7e214d391" />
+
+## Introduction
 ## 1. What is JSDoc?
 JSDoc is a documentation tool for JavaScript that lets developers write structured comments directly inside their code. These comments describe functions, parameters, return values, classes, and other elements in a standardized format. From those comments, JSDoc can automatically generate clear, formatted documentation (usually in HTML) that explains how the code works and how to use it.
 
