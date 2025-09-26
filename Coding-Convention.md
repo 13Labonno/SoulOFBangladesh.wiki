@@ -18,21 +18,21 @@ Follow consistent standards in naming, indentation, and overall structure in **P
 
 
 
-## 1. Functions and Methods
-- Use **PascalCase**, each word starting capitalized.  
-- Function names must clearly describe their action.  
+## **1. Functions and Methods**
+ Use **PascalCase**, each word starting capitalized.  
+ Function names must clearly describe their action.  
 
 ```php
 function GetUserProfile() { ... }
 
 
 
-## Classes:
+## **Classes:**
 
 class UserProfile { ... }
 
 
-## Database Tables and Columns (MySQL):
+## **Database Tables and Columns (MySQL):**
 
 CREATE TABLE UserProfile (
     UserId INT PRIMARY KEY,
@@ -40,12 +40,12 @@ CREATE TABLE UserProfile (
 );
 
 
-Files and Directories:
+## **Files and Directories:**
 
 /ProjectRoot/UserController.php
 /Assets/UserProfile.js
 
-3. Comments and Documentation
+## **3. Comments and Documentation**
 
 PHP DocBlocks:
 
@@ -57,7 +57,7 @@ PHP DocBlocks:
 function GetUserProfile($UserId) { ... }
 
 
-Inline Comments:
+## **Inline Comments:**
 
 let Total = Price * Quantity; // Calculate total price
 
