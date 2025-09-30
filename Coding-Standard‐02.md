@@ -120,3 +120,55 @@ for better readability and accessibility.
 </div>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+### 2. CSS Standards  
+
+• Classes: kebab-case (e.g., info-box, read-more-btn).  
+• IDs: camelCase for unique elements.  
+• Indentation: 2 spaces.  
+• Avoid inline styles; use classes.  
+• Use CSSvariables for colors, fonts, and spacing.  
+• Responsive design with mobile-first media queries.  
+• Comment sections for clarity and maintainability.  
+
+---
+
+**Example:**  
+
+```css
+:root {
+  --primary-color: #44f19a;
+  --secondary-color: #fff;
+  --font-size-base: 16px;
+}
+
+.signup-op a {
+  text-decoration: none;
+  border: 2px solid #000;
+  background-color: var(--primary-color);
+  padding: 8px 20px;
+  color: black;
+  transition: 0.8s ease;
+}
+
+.signup-op a:hover {
+  background-color: var(--secondary-color);
+}
+
+@media (max-width: 768px) {
+  .ad-banner { display: none; }
+}
+
+---
+ ###3. JavaScript Standards
+ • Variables and functions: camelCase.
+ • Constants: UPPERCASE.
+ • Use ES6+ features: let, const, arrow functions, template
+ literals.
+ • Encapsulate logic in window.onload or IIFE to avoid global
+ scope pollution.
+ • Event delegation preferred for multiple elements.
+ • Error handling using try-catch.
+ • Modular JS: separate files per component
