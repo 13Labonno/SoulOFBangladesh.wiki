@@ -1,8 +1,4 @@
-This looks like you want to put the content of the PDF document into a GitHub Wiki page using **Markdown** formatting.
 
-Based on the structure shown in the image and the content of the PDF, here is the Markdown you can copy and paste into your GitHub Wiki page. I've ensured headings and lists align with the provided structure and content.
-
-````markdown
 # Coding Standard
 
 [cite_start]**Course Code: ICE-4102** [cite: 2]
