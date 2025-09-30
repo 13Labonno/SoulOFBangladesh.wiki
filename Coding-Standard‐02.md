@@ -1,14 +1,14 @@
-# 📘 Coding Standard  
+# Coding Standard  
 
 **Course Code:** ICE-4102  
 **Course Title:** Software Testing and Maintenance Lab  
 
 ---
 
-### 👥 Submitted by  
+###  Submitted by  
 **Group-04**  
 
-### 🎓 Submitted to  
+###  Submitted to  
 - Dr. Md. Musfique Anwar, Professor, CSE, JU  
 - Md. Sazzadul Islam Prottasha, Lecturer, ICT, BUP  
 
@@ -82,7 +82,7 @@ debugging.
 
 
 ---
-## 3. CODINGSTANDARDS  
+## 3. CODING STANDARDS  
 
 ### Introduction  
 Coding standards are a set of guidelines that ensure code is readable, maintainable,  
@@ -92,83 +92,23 @@ HTML, CSS, JavaScript, SQL, and overall project structure.
 
 ---
 
-### 1. HTMLStandards  
+### 1. HTML Standards
 
-• SemanticStructure: Usesemantictagslike `<header>`, `<section>`, `<footer>`  
-for better readability and accessibility.  
+* **Semantic Structure:** Use semantic tags like `<header>`, `<section>`, `<footer>` for better readability and accessibility[cite: 47].
+* **Class Naming:** Use **kebab-case** for CSS classes[cite: 48].
+* **ID Naming:** Use **camelCase** for unique element identifiers (usually JS hooks)[cite: 49].
+* **Attributes:** Include `alt` for images and descriptive `name` for form inputs[cite: 50].
+* **Accessibility:** Use ARIA attributes like `role` and `aria-label` where necessary[cite: 51].
+* **Forms:** Use proper input types, `required`, and `pattern` for client-side validation[cite: 52].
+* **Meta tags:** Proper `charset` and `viewport` in `<head>` for responsive design[cite: 53].
 
-• Class Naming: Use kebab-case for CSS classes.  
-
-• IDNaming: UsecamelCaseforuniqueelement identifiers (usually JS hooks).  
-
-• Attributes: Include alt for images and descriptive name for form inputs.  
-
-• Accessibility: Use ARIA attributes like role and aria-label where necessary.  
-
-• Forms: Use proper input types, required, and pattern for client-side validation.  
-
-• Meta tags: Proper charset and viewport in `<head>` for responsive design.  
-
-**Example:**  
-
+**Example:**
 ```html
-<div id="adBanner" class="ad-banner" role="region" aria-label="Advertisement">
- <span class="ad-close" onclick="closeAd()">&times;</span>
- <a href="handmade/index.html" target="_blank" class="ad-link">
-   <img id="adImage" src="images/destination/ad.jpg" alt="Advertisement" />```
- </a>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<div id="adBanner" class="ad-banner" role="region" aria-label="Advertising Banner">
+    <span class="ad-close" onclick="closeAd()">&times;</span>
+    <a href="handmade/index.html" target="_blank" class="ad-link">
+        <img id="adImage" src="images/destination/ad.jpg" alt="Advertisement Image">
+    </a>
 </div>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
----
-### 2. CSS Standards  
-
-• Classes: kebab-case (e.g., info-box, read-more-btn).  
-• IDs: camelCase for unique elements.  
-• Indentation: 2 spaces.  
-• Avoid inline styles; use classes.  
-• Use CSSvariables for colors, fonts, and spacing.  
-• Responsive design with mobile-first media queries.  
-• Comment sections for clarity and maintainability.  
-
----
-
-**Example:**  
-
-```css
-:root {
-  --primary-color: #44f19a;
-  --secondary-color: #fff;
-  --font-size-base: 16px;
-}
-
-.signup-op a {
-  text-decoration: none;
-  border: 2px solid #000;
-  background-color: var(--primary-color);
-  padding: 8px 20px;
-  color: black;
-  transition: 0.8s ease;
-}
-
-.signup-op a:hover {
-  background-color: var(--secondary-color);
-}
-
-@media (max-width: 768px) {
-  .ad-banner { display: none; }
-}
-
----
- ###3. JavaScript Standards
- • Variables and functions: camelCase.
- • Constants: UPPERCASE.
- • Use ES6+ features: let, const, arrow functions, template
- literals.
- • Encapsulate logic in window.onload or IIFE to avoid global
- scope pollution.
- • Event delegation preferred for multiple elements.
- • Error handling using try-catch.
- • Modular JS: separate files per component
