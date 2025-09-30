@@ -289,3 +289,6 @@ Adhering to coding standards ensures our project is **readable, maintainable, an
 3. JavaScript Style Guide (Airbnb). https://github.com/airbnb/javascript  
 4. MySQL Naming Conventions. https://dev.mysql.com/doc/  
 
+---
+
+*Edited by Aurnab*
