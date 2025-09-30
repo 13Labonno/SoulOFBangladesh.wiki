@@ -122,7 +122,7 @@ for better readability and accessibility.
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+---
 ### 2. CSS Standards  
 
 • Classes: kebab-case (e.g., info-box, read-more-btn).  
