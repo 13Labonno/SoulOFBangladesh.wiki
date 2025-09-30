@@ -115,7 +115,7 @@ for better readability and accessibility.
 <div id="adBanner" class="ad-banner" role="region" aria-label="Advertisement">
  <span class="ad-close" onclick="closeAd()">&times;</span>
  <a href="handmade/index.html" target="_blank" class="ad-link">
-   <img id="adImage" src="images/destination/ad.jpg" alt="Advertisement" />
+   <img id="adImage" src="images/destination/ad.jpg" alt="Advertisement" />```
  </a>
 </div>
 <meta charset="UTF-8">
