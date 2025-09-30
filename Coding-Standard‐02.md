@@ -291,4 +291,5 @@ Adhering to coding standards ensures our project is **readable, maintainable, an
 
 ---
 
-*Edited by Aurnab*
+<div align="center">*Edited by Aurnab*</div>
+
