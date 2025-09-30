@@ -112,3 +112,43 @@ HTML, CSS, JavaScript, SQL, and overall project structure.
         <img id="adImage" src="images/destination/ad.jpg" alt="Advertisement Image">
     </a>
 </div>
+````
+
+-----
+
+### 2\. CSS Standards
+
+  * [cite\_start]**Classes:** **kebab-case** (e.g., `info-box`, `read-more-btn`)[cite: 65].
+  * [cite\_start]**IDs:** **camelCase** for unique elements[cite: 66].
+  * [cite\_start]**Indentation:** 2 spaces[cite: 67].
+  * [cite\_start]Avoid inline styles; use classes[cite: 68].
+  * [cite\_start]Use **CSS variables** for colors, fonts, and spacing[cite: 69].
+  * [cite\_start]**Responsive design** with mobile-first media queries[cite: 70].
+  * [cite\_start]Comment sections for clarity and maintainability[cite: 71].
+
+**Example:**
+
+```css
+:root {
+    --primary-color: #2344f19a;
+    --secondary-color: #fff;
+    --font-size-base: 16px;
+}
+.signup-op a {
+    text-decoration: none;
+    border: 2px solid #000;
+    background-color: var(--primary-color);
+    padding: 8px 20px;
+    color: black;
+    transition: 0.8s ease;
+}
+.signup-op a:hover {
+    background-color: var(--secondary-color);
+}
+@media (max-width: 768px) {
+    .ad-banner { display: none; }
+}
+```
+
+-----
+
