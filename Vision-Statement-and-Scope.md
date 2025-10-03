@@ -1,5 +1,6 @@
 # Vision & Scope Document
-![Vision](../resources/AllPictures/Vision.png)
+<img width="800" height="600" alt="Vision" src="https://github.com/user-attachments/assets/970839e8-7d2f-4b12-8c06-4870124c6c69" />
+
 ## Project Title: Soul of Bangladesh
 
 ### Project Team Members
@@ -16,6 +17,7 @@
 ## 1. Project Charter / Vision Statement
 
 ### Vision Statement:
+<img width="750" height="300" alt="visionStatement" src="https://github.com/user-attachments/assets/9527094d-8391-4d98-9e83-38698cba10c3" />
 
 To design and deliver a scalable, interactive digital platform that preserves, promotes, and educates audiences about Bangladesh's cultural identity. The platform will provide structured, authentic, and accessible cultural content while ensuring high user engagement and incremental value delivery through the Scrum framework.
 
