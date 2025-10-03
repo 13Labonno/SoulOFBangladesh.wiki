@@ -1,5 +1,5 @@
 # Vision & Scope Document
-![Vision Statement](../resources/AllPictures/Vision.png)
+![Vision](../resources/AllPictures/Vision.png)
 ## Project Title: Soul of Bangladesh
 
 ### Project Team Members
