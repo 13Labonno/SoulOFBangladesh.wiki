@@ -33,7 +33,7 @@ PHPDoc comments start with `/**` and end with `*/`. Inside, you can add a descri
 function addNumbers(int $a, int $b): int
 {
     return $a + $b;
-}    
+}```
 
 ---
 
