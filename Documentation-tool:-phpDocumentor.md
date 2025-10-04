@@ -1,4 +1,4 @@
-![PHPDocumentor Logo](https://symfony.com/uploads/projects/phpdocumentor.png)
+![PHPDocumentor Logo](https://symfony.com/uploads/projects/phpdocumentor.png)  
 # PHPDocumentor Documentation  
 PHPDoc  
 
@@ -38,6 +38,7 @@ function addNumbers(int $a, int $b): int
 ---
 
 ### 3. phpDocumentor Tags and Their Meaning
+
 a) @param – Documents a function or method parameter (type, name, description).
 b) @return – Describes the return value and type of a function or method.
 c) @var – Declares the type of a variable or class property.
@@ -69,3 +70,6 @@ bb) @category – Categorizes classes or functions into a group.
 cc) @internal – Marks code as internal-only (hidden from public docs).
 dd) @ignore – Excludes an element from the generated documentation.
 ee) @tutorial – Links to a tutorial or learning resource.
+
+
+
