@@ -40,8 +40,6 @@ function addNumbers(int $a, int $b): int
 
 ### 3. phpDocumentor Tags and Their Meaning
 
-### 3. phpDocumentor Tags and Their Meaning
-
 a) `@param` – Documents a function or method parameter (type, name, description).  
 b) `@return` – Describes the return value and type of a function or method.  
 c) `@var` – Declares the type of a variable or class property.  
