@@ -1,4 +1,4 @@
-![PHPDocumentor Logo](https://www.phpdoc.org/images/phpdoc-logo.png)
+![PHPDocumentor Logo](https://symfony.com/uploads/projects/phpdocumentor.png)
 # PHPDocumentor Documentation  
 PHPDoc  
 
