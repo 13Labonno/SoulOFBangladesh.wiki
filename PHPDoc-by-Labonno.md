@@ -126,9 +126,3 @@ Configuration file(s)
 phpDocumentor also supports the use of configuration files (named phpdoc.xml or phpdoc.dist.xml by default).
 Please consult the documentation to see the format and supported options.
 
-### Nightly builds
-
-PhpDocumentor doesn't have nightly releases.
-However, during each pipeline a phar artifact is built.
-If you want to test the bleeding edge version of phpDocumentor, have a look in the [actions] section of this repository.
-Each successful QA workflow has an Artifacts section at the bottom with the phar artifact built.
