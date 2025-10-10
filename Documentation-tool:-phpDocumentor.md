@@ -1,16 +1,15 @@
-![PHPDocumentor Logo](https://symfony.com/uploads/projects/phpdocumentor.png)
-
+![PHPDocumentor Logo](https://symfony.com/uploads/projects/phpdocumentor.png)  
 # PHPDocumentor Documentation  
-**PHPDoc**
+PHPDoc  
 
 ---
 
 ## Introduction  
 
 ### 1. What is phpDocumentor?  
-phpDocumentor is a **documentation generator for PHP**. It allows developers to write **structured comments (DocBlocks)** directly in their code to describe classes, methods, functions, properties, and files.  
+phpDocumentor is a documentation generator for PHP. It lets developers write **structured comments (DocBlocks)** directly in their code to describe classes, methods, functions, properties, and files.  
 
-From these comments, phpDocumentor automatically generates **clean, formatted documentation** (usually in HTML) that explains the codebase and how to use it.  
+From these comments, phpDocumentor automatically generates clean, formatted documentation (usually in HTML) that explains the codebase and how to use it.  
 
 It also integrates with many IDEs, providing **autocompletion, inline hints, and quick navigation** based on the PHPDoc annotations.  
 
@@ -35,184 +34,214 @@ function addNumbers(int $a, int $b): int
 {
     return $a + $b;
 }
-3. phpDocumentor Tags and Their Meaning
-Tag	Description
-@param	Documents a function or method parameter (type, name, description).
-@return	Describes the return value and type of a function or method.
-@var	Declares the type of a variable or class property.
-@example	Links to or provides a usage example of the documented code.
-@see	References related code, classes, or external documentation.
-@author	States the author of the file, class, or code element.
-@version	Indicates the version of the element or package.
-@since	Specifies when an element was introduced.
-@deprecated	Marks code as outdated and may suggest an alternative.
-@throws	Documents exceptions that a method or function may throw.
-@license	Provides licensing information for the code.
-@file	Describes the overall purpose of a file.
-@constant	Documents a class constant or global constant.
-@readonly	Marks a property as read-only.
-@private	Indicates a method or property is private.
-@protected	Indicates a method or property is protected.
-@public	Explicitly marks something as public.
-@class	Defines a class.
-@interface	Defines an interface.
-@trait	Defines a trait.
-@extends	Indicates that a class inherits from another class.
-@implements	States that a class implements an interface.
-@uses	Declares that a class, method, or property uses another element.
-@method	Documents magic or dynamically defined methods.
-@property	Documents dynamic or magic properties.
-@package	Groups related elements into a package.
-@subpackage	Defines a subpackage within a package.
-@category	Categorizes classes or functions into a group.
-@internal	Marks code as internal-only (hidden from public docs).
-@ignore	Excludes an element from the generated documentation.
-@tutorial	Links to a tutorial or learning resource.
+```
 
-Installation
-There are three recommended ways to install phpDocumentor:
+---
 
-Using Docker (recommended)
+### 3. phpDocumentor Tags and Their Meaning
 
-Using Phive
+a) `@param` – Documents a function or method parameter (type, name, description).  
+b) `@return` – Describes the return value and type of a function or method.  
+c) `@var` – Declares the type of a variable or class property.  
+d) `@example` – Links to or provides a usage example of the documented code.  
+e) `@see` – References related code, classes, or external documentation.  
+f) `@author` – States the author of the file, class, or code element.  
+g) `@version` – Indicates the version of the element or package.  
+h) `@since` – Specifies when an element was introduced.  
+i) `@deprecated` – Marks code as outdated and may suggest an alternative.  
+j) `@throws` – Documents exceptions that a method or function may throw.  
+k) `@license` – Provides licensing information for the code.  
+l) `@file` – Describes the overall purpose of a file.  
+m) `@constant` – Documents a class constant or global constant.  
+n) `@readonly` – Marks a property as read-only.  
+o) `@private` – Indicates a method or property is private.  
+p) `@protected` – Indicates a method or property is protected.  
+q) `@public` – Explicitly marks something as public.  
+r) `@class` – Defines a class.  
+s) `@interface` – Defines an interface.  
+t) `@trait` – Defines a trait.  
+u) `@extends` – Indicates that a class inherits from another class.  
+v) `@implements` – States that a class implements an interface.  
+w) `@uses` – Declares that a class, method, or property uses another element.  
+x) `@method` – Documents magic or dynamically defined methods.  
+y) `@property` – Documents dynamic or magic properties.  
+z) `@package` – Groups related elements into a package.  
+aa) `@subpackage` – Defines a subpackage within a package.  
+bb) `@category` – Categorizes classes or functions into a group.  
+cc) `@internal` – Marks code as internal-only (hidden from public docs).  
+dd) `@ignore` – Excludes an element from the generated documentation.  
+ee) `@tutorial` – Links to a tutorial or learning resource.
 
-Using Composer
+## Installation
 
-Downloading a PHAR file (stand-alone)
+There are four recommended ways to install phpDocumentor, depending on your workflow:
 
-1. Using Docker (Recommended)
-If you have Docker installed, you can run phpDocumentor without installing any dependencies:
+1. Docker Image (Recommended) – No setup required.
 
-bash
-Copy code
-docker run --rm -v "$(pwd):/data" phpdoc/phpdoc:3
-To make it easier to use, create a command alias:
+2. Phive Dependency Manager – Adds phpDocumentor as a dependency.
 
-bash
-Copy code
-alias phpdoc="docker run --rm -v '$(pwd):/data' phpdoc/phpdoc:3"
-After doing this, you can run phpDocumentor globally from any directory using:
+3. PHAR File – Stand-alone, single-file executable.
 
-bash
-Copy code
-phpdoc
-2. Using Phive
-If Phive is installed globally, run the following command:
+4. Composer Package – Integrates phpDocumentor into your PHP project.
 
-bash
-Copy code
-phive install phpDocumentor
-Once installed, phpDocumentor can be executed directly from the terminal.
+Option 1: Using Docker
 
-For more information, visit the Phive Website.
+Docker is the easiest method because all dependencies come pre-installed.
 
-3. Using Composer
-If you use Composer in your project, add phpDocumentor as a dependency:
+```php
+$ docker run --rm -v "$(pwd):/data" phpdoc/phpdoc:3
+```
 
-bash
-Copy code
-composer require phpdocumentor/shim --dev
-Run phpDocumentor from your project:
+For convenience, create a shortcut alias:
 
-bash
-Copy code
-vendor/bin/phpdoc run -d . -t docs/api
-4. Stand-alone (PHAR File)
+```php
+$ alias phpdoc="docker run --rm -v '$(pwd):/data' phpdoc/phpdoc:3"
+```
+
+You can then use phpdoc from any directory.
+
+Option 2: Using Phive
+
+If Phive is installed globally, run:
+
+```php
+$ phive install phpDocumentor
+```
+
+After installation, phpDocumentor can be executed directly.
+See more at https://phar.io/
+
+Option 3: Using a PHAR File
+
 You can download the latest .phar file from:
 
 https://phpdoc.org/phpDocumentor.phar
 
-GitHub Releases
+or from [GitHub Releases](https://github.com/phpDocumentor/phpDocumentor/releases)
 
-Run it using PHP:
+Run phpDocumentor with:
 
-bash
-Copy code
-php phpDocumentor.phar run -d . -t docs/api
-Or make it executable and move it to a system-wide folder:
+```php
+$ php phpDocumentor.phar run -d . -t docs/api
+```
 
-bash
-Copy code
-chmod +x phpDocumentor.phar
-mv phpDocumentor.phar /usr/local/bin/phpDocumentor
-Now, you can run it globally:
+To make it executable globally:
 
-bash
-Copy code
-phpDocumentor run -d . -t docs/api
-System Requirements
-If you are using Docker or GitHub Actions, skip this section — dependencies are pre-installed.
+```php
+$ chmod +x phpDocumentor.phar
+$ mv phpDocumentor.phar /usr/local/bin/phpDocumentor
+```
 
-Otherwise, make sure you have:
+Then run:
+```php
+$ phpDocumentor run -d . -t docs/api
+```
+Option 4: Using Composer
+
+If your project uses Composer, add phpDocumentor as a dependency:
+
+```php
+$ composer require phpdocumentor/shim
+```
+
+This installs a shim package that automatically fetches the latest version.
+You can then run:
+
+```php
+$ vendor/bin/phpdoc run -d . -t docs/api
+```
+
+2. System Requirements
 
 PHP 8.1.2 or higher
 
-The mbstring PHP extension
+mbstring PHP extension
 
-(Optional) PlantUML for generating UML diagrams
+PlantUML (optional, for diagrams)
+
+If you use Docker or GitHub Actions, dependencies are already included.
 
 Usage
-1. Documenting Code
-Add DocBlocks above each function, class, or file.
+1. Document
 
-Simple Example:
+To document your code, add a /** ... */ comment block above each class, function, or method.
 
-php
-Copy code
+Example (simple):
+```php
 /**
  * Retrieves a user by email.
  */
 function getUserByEmail(string $email) {
-    // code...
+    // ...
 }
-Detailed Example:
+```
 
-php
-Copy code
+Example (detailed):
+```php
 /**
  * Retrieves a user by email.
  *
- * @param string $email The email address of the user.
- * @return User The user object.
- * @throws NotFoundException If the user is not found.
+ * @param string $email The user's email address
+ * @return User The user object
+ * @throws NotFoundException When the user is not found
  */
 function getUserByEmail(string $email): User {
-    // code...
+    // ...
 }
-It’s better to document all your code briefly than only a few functions in detail.
+```
 
-2. Generating Documentation
-Once your code is documented, run phpDocumentor:
+2. Generate Documentation
 
-bash
-Copy code
-phpdoc run -d . -t docs/api
-Flag	Description
--d	Directory containing PHP files
--t	Target directory for generated docs
+Once your code is documented, generate your documentation with phpDocumentor:
+```php
+$ phpdoc run -d . -t docs/api
+```
 
-phpDocumentor will generate HTML documentation that can be opened in a browser.
+-d specifies the source directory.
 
-Advantages and Disadvantages
-Advantages
-Self-Documentation: Keeps documentation close to the source code for easy maintenance.
+-t defines the target output folder (e.g., docs/api).
 
-Automated Documentation: Automatically generates up-to-date HTML documentation.
 
-IDE Integration: Provides autocompletion and inline help in supported IDEs.
+phpDocumentor will scan your project, parse all DocBlocks, and generate a structured, browsable HTML documentation site.
 
-Type Checking Support: Helps identify type mismatches and improve code accuracy.
+### 1. Advantages
 
-Disadvantages
-Maintenance Overhead: DocBlocks must be kept up to date with code changes.
+a) Self-Documentation
+Advantage: Embeds documentation directly within the code, making it self-explanatory.
+Why it matters: Improves readability and helps new developers understand the project without needing separate manuals.
 
-Risk of Outdated Docs: If not maintained, documentation can become inaccurate.
+b) Automated Documentation Generation
+Advantage: Automatically creates HTML docs from comments.
+Why it matters: Keeps docs synchronized with the codebase and reduces manual effort.
 
-Learning Curve: New developers need to learn the tagging syntax.
+c) IDE Integration
+Advantage: Works seamlessly with many PHP IDEs (like PhpStorm, VS Code).
+Why it matters: Enables inline hints, autocompletion, and better navigation.
 
-Possible Redundancy: Some DocBlocks may repeat obvious code information.
+d) Supports Type Checking
+Advantage: Tag types (@param, @return) aid IDEs in static analysis.
+Why it matters: Helps catch errors early and improves development productivity.
 
-Summary
-phpDocumentor is a powerful PHP documentation tool that helps developers write structured, standardized, and maintainable code documentation directly within their projects.
+### 2. Disadvantages
 
-By generating human-readable HTML documentation automatically, it makes understanding and maintaining PHP codebases easier for teams of any size.
+a) Extra Maintenance Effort
+Disadvantage: Writing and updating DocBlocks requires ongoing effort.
+Consideration: Teams should include documentation updates in their review workflow.
+
+b) Risk of Outdated Documentation
+Disadvantage: Comments can become inaccurate if not maintained.
+Consideration: Keep documentation changes in sync with code changes.
+
+c) Learning Curve for Beginners
+Disadvantage: Developers new to phpDocumentor need to learn tag syntax and conventions.
+Consideration: Provide internal guidelines or training sessions.
+
+d) Possible Redundancy
+Disadvantage: Some comments may repeat what’s already clear from the code.
+Consideration: Focus on describing intent and logic, not just restating code.
+
+## Summary
+
+phpDocumentor is a powerful, standards-based tool for PHP documentation.
+By embedding documentation directly into your code, it ensures clarity, consistency, and easier maintenance.
+When used consistently, it becomes an integral part of professional PHP development.
