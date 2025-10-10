@@ -161,7 +161,7 @@ PlantUML (optional, for diagrams)
 
 If you use Docker or GitHub Actions, dependencies are already included.
 
-Usage
+## Usage
 1. Document
 
 To document your code, add a /** ... */ comment block above each class, function, or method.
@@ -190,7 +190,7 @@ function getUserByEmail(string $email): User {
 }
 ```
 
-2. Generate Documentation
+2. Generation of Document
 
 Once your code is documented, generate your documentation with phpDocumentor:
 ```php
@@ -203,8 +203,8 @@ $ phpdoc run -d . -t docs/api
 
 
 phpDocumentor will scan your project, parse all DocBlocks, and generate a structured, browsable HTML documentation site.
-
-### 1. Advantages
+## Advantages and Disadvantages of phpDocumentor
+1. Advantages
 
 a) Self-Documentation
 Advantage: Embeds documentation directly within the code, making it self-explanatory.
@@ -222,7 +222,7 @@ d) Supports Type Checking
 Advantage: Tag types (@param, @return) aid IDEs in static analysis.
 Why it matters: Helps catch errors early and improves development productivity.
 
-### 2. Disadvantages
+2. Disadvantages
 
 a) Extra Maintenance Effort
 Disadvantage: Writing and updating DocBlocks requires ongoing effort.
@@ -240,7 +240,7 @@ d) Possible Redundancy
 Disadvantage: Some comments may repeat what’s already clear from the code.
 Consideration: Focus on describing intent and logic, not just restating code.
 
-## Summary
+### Summary
 
 phpDocumentor is a powerful, standards-based tool for PHP documentation.
 By embedding documentation directly into your code, it ensures clarity, consistency, and easier maintenance.
