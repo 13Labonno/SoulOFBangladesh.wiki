@@ -73,7 +73,7 @@ dd) `@ignore` – Excludes an element from the generated documentation.
 ee) `@tutorial` – Links to a tutorial or learning resource.
 
 ## Installation
-
+### 1. How to Install phpDocumentor
 There are four recommended ways to install phpDocumentor, depending on your workflow:
 
 1. Docker Image (Recommended) – No setup required.
@@ -84,7 +84,7 @@ There are four recommended ways to install phpDocumentor, depending on your work
 
 4. Composer Package – Integrates phpDocumentor into your PHP project.
 
-Option 1: Using Docker
+### Option 1: Using Docker
 
 Docker is the easiest method because all dependencies come pre-installed.
 
@@ -100,7 +100,7 @@ $ alias phpdoc="docker run --rm -v '$(pwd):/data' phpdoc/phpdoc:3"
 
 You can then use phpdoc from any directory.
 
-Option 2: Using Phive
+### Option 2: Using Phive
 
 If Phive is installed globally, run:
 
@@ -111,7 +111,7 @@ $ phive install phpDocumentor
 After installation, phpDocumentor can be executed directly.
 See more at https://phar.io/
 
-Option 3: Using a PHAR File
+### Option 3: Using a PHAR File
 
 You can download the latest .phar file from:
 
@@ -136,7 +136,7 @@ Then run:
 ```php
 $ phpDocumentor run -d . -t docs/api
 ```
-Option 4: Using Composer
+### Option 4: Using Composer
 
 If your project uses Composer, add phpDocumentor as a dependency:
 
@@ -151,7 +151,7 @@ You can then run:
 $ vendor/bin/phpdoc run -d . -t docs/api
 ```
 
-2. System Requirements
+### 2. System Requirements
 
 PHP 8.1.2 or higher
 
