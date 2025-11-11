@@ -85,6 +85,10 @@ class StoryTest extends TestCase {
     }
 }
 ---
+---
+ ##Codeception – Integration Test Example 
+
+
 class StoryCest {
     public function submitStoryTest(IntegrationTester $I) {
         $I->amOnPage('/submit-story');
@@ -100,6 +104,8 @@ class StoryCest {
     }
 }
 ---
+---
+
 ## ▶️ Command Setup to Run Tests
 
 ### Run PHPUnit (Unit Tests)
