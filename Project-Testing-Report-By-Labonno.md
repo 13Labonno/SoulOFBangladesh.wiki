@@ -14,6 +14,7 @@ To keep the workflow clean and industry-aligned, one dedicated tool per test typ
 
 ---
 
+
 ## 🧰 Tools Selected
 
 | **Testing Type** | **Tool Chosen** | **Purpose** |
@@ -62,4 +63,39 @@ To keep the workflow clean and industry-aligned, one dedicated tool per test typ
 ---
 
 ## 📁 Project Testing Folder Structure
+SoulOfBangladesh/
+│── tests/
+│ ├── Unit/ # PHPUnit tests
+│ │ └── StoryTest.php
+│ ├── Integration/ # Codeception tests
+│ │ └── StoryCest.php
+│── vendor/
+│── app/
+│── public/
+│── codeception.yml
+│── phpunit.xml
+
+
+---
+
+## 🧪 Sample Test Cases
+
+### PHPUnit – Unit Test Example
+**Testing model data insertion**
+
+```php
+use PHPUnit\Framework\TestCase;
+use App\Models\StoryModel;
+
+class StoryTest extends TestCase {
+    public function testStoryInsert() {
+        $story = new StoryModel();
+        $result = $story->addStory("Liberation War", "This is a historic story");
+
+        $this->assertTrue($result);
+    }
+}
+
+
+
 
