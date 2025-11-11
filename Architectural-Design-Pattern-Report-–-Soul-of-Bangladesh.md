@@ -1,7 +1,7 @@
 
-<img width="738" height="416" alt="image" src="https://github.com/user-attachments/assets/f1e8d637-44f3-4376-b4d4-9e42d34dfa7d" />
-
 # Architectural Design Pattern – Soul of Bangladesh
+
+<img width="738" height="416" alt="image" src="https://github.com/user-attachments/assets/f1e8d637-44f3-4376-b4d4-9e42d34dfa7d" />
 
 ## Introduction
 “Soul of Bangladesh” is a cultural web platform designed to represent the core identity of
