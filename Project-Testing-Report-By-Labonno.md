@@ -63,8 +63,7 @@ To keep the workflow clean and industry-aligned, one dedicated tool per test typ
 ---
 
 ## 📁 Project Testing Folder Structure
-SoulOfBangladesh/ |— tests/ | |— Unit/ # PHPUnit tests | | |— StoryTest.php | |— Integration/ # Codeception tests | | |— StoryCest.php |— vendor/ |— app/ |— public/ |— codeception.yml |— phpunit.xml
-
+<img width="379" height="427" alt="image" src="https://github.com/user-attachments/assets/402d11f7-a57c-4693-9638-1d18b8244faf" />
 
 ---
 
@@ -101,7 +100,39 @@ class StoryCest {
     }
 }
 ---
+## ▶️ Command Setup to Run Tests
+
+### Run PHPUnit (Unit Tests)
+```bash
+./vendor/bin/phpunit tests/Unit
+
+### Run Codeception (Integration Tests)
+
+./vendor/bin/codecept run integration
 
 
+---
+## ✨ Benefits Achieved in the Project
 
+| Benefit | Impact on Soul of Bangladesh |
+| :--- | :--- |
+| **Bug-free components** | No broken models/controllers |
+| **Stable system workflows** | Smooth login, posts, admin actions |
+| **Secure database handling** | Clean validated data |
+| **Real-world user simulation** | Tests behave like real users |
+| **Scalable codebase** | Easy to expand features |
+---
+## 🎯 Conclusion
 
+By using:
+* **PHPUnit** $\rightarrow$ to verify isolated components
+* **Codeception** $\rightarrow$ to validate full system behavior
+
+The project reaches:
+* ☑ Higher stability
+* ☑ Better security
+* ☑ Scalable architecture
+* ☑ Real user flow validation
+* ☑ Production-ready confidence
+
+This testing strategy ensures *Soul of Bangladesh* is not just functional, but **engineering-solid**.
