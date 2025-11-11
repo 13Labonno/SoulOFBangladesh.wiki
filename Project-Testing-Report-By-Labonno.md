@@ -63,17 +63,7 @@ To keep the workflow clean and industry-aligned, one dedicated tool per test typ
 ---
 
 ## 📁 Project Testing Folder Structure
-SoulOfBangladesh/
-│── tests/
-│ ├── Unit/ # PHPUnit tests
-│ │ └── StoryTest.php
-│ ├── Integration/ # Codeception tests
-│ │ └── StoryCest.php
-│── vendor/
-│── app/
-│── public/
-│── codeception.yml
-│── phpunit.xml
+SoulOfBangladesh/ |— tests/ | |— Unit/ # PHPUnit tests | | |— StoryTest.php | |— Integration/ # Codeception tests | | |— StoryCest.php |— vendor/ |— app/ |— public/ |— codeception.yml |— phpunit.xml
 
 
 ---
@@ -95,6 +85,22 @@ class StoryTest extends TestCase {
         $this->assertTrue($result);
     }
 }
+---
+class StoryCest {
+    public function submitStoryTest(IntegrationTester $I) {
+        $I->amOnPage('/submit-story');
+        $I->fillField('title', 'Language Movement 1952');
+        $I->fillField('description', 'Historic moment for Bangladesh');
+        $I->click('Submit');
+
+        $I->seeInDatabase('stories', [
+            'title' => 'Language Movement 1952'
+        ]);
+
+        $I->see('Story Submitted Successfully');
+    }
+}
+---
 
 
 
