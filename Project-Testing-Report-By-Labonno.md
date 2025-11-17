@@ -1,91 +1,60 @@
-# 🧪 Software Testing Report – *Soul of Bangladesh*
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Got it — you want the <strong>entire PDF content converted into GitHub-Wiki markdown</strong>, <strong>WITHOUT splitting the Codeception section</strong>, and <strong>kept as one continuous piece</strong> exactly like your screenshot.</p>
+<p>Here is the <strong>full, clean, unbroken GitHub Wiki markup</strong> of your PDF:</p>
+<hr>
+<h1>🧪 Software Testing Report – <em>Soul of Bangladesh</em></h1>
+<p><strong>Project:</strong> Soul of Bangladesh<br>
+<strong>Architecture:</strong> MVC (Model–View–Controller)<br>
+<strong>Testing Types Used:</strong> Unit Testing, Integration Testing</p>
+<hr>
+<h2>🏁 Introduction</h2>
+<p>To ensure <strong>Soul of Bangladesh</strong> is stable, modular, and user-ready, two structured testing methods were applied.</p>
+<p>To keep the workflow clean and industry-aligned, one dedicated tool per test type was used instead of multiple overlapping frameworks.</p>
+<hr>
+<h2>🧰 Tools Selected</h2>
 
-**Project:** Soul of Bangladesh  
-**Architecture:** MVC (Model–View–Controller)  
-**Testing Types Used:** Unit Testing, Integration Testing  
+Testing Type | Tool Chosen | Purpose
+-- | -- | --
+Unit Testing | PHPUnit | Test individual components like controllers, models, functions
+Integration Testing | Codeception | Test full system flows (DB, API, forms, login, UI behavior, modules working together)
 
----
 
-## 🏁 Introduction
-
-To ensure **Soul of Bangladesh** is stable, modular, and user-ready, two structured testing methods were applied.
-
-To keep the workflow clean and industry-aligned, one dedicated tool per test type was used instead of multiple overlapping frameworks.
-
----
-
-## 🧰 Tools Selected
-
-| **Testing Type**      | **Tool Chosen** | **Purpose**                                                                 |
-|-----------------------|-----------------|-----------------------------------------------------------------------------|
-| Unit Testing          | PHPUnit         | Test individual components like controllers, models, functions             |
-| Integration Testing   | Codeception     | Test full system flows (DB, API, forms, login, UI behavior, modules working together) |
-
----
-
-## ⚙️ Why These Tools?
-
-### ✅ Why PHPUnit for Unit Testing?
-
-1. Industry standard for PHP apps  
-2. Perfectly fits MVC component testing  
-3. Supports mock objects  
-4. Fast, lightweight, and automation-friendly  
-
-### 🔄 Why Codeception for Integration Testing?
-
-1. Built specifically for integration & system testing  
-2. Can test DB, APIs, UI, Forms, Auth together  
-3. Simulates real user behavior  
-4. Has database verification built-in  
-5. Best choice when modules must communicate properly  
-
----
-
-## 🔍 What Was Tested
-
-### 🧩 Unit Testing (PHPUnit)
-
-| **Component**     | **Purpose**                  |
-|-------------------|-----------------------------|
-| Controllers       | Validate request handling   |
-| Models            | Ensure correct DB queries   |
-| Helper functions  | Validate logic & return values |
-| Form validation   | Check input processing      |
-
-### 🔗 Integration Testing (Codeception)
-
-| **Scenario**         | **Test Goal**                          |
-|----------------------|----------------------------------------|
-| Login → Dashboard    | Correct authentication flow            |
-| Story Submission     | Save to DB & reflect on UI             |
-| Comments & Reactions | Multi-module interaction               |
-| Admin Panel          | Restricted actions & DB updates        |
-| Full request cycles  | Controller → Model → DB → Response     |
-
----
-
-## 📁 Project Testing Folder Structure
-
-![Project Testing Folder Structure](https://github.com/user-attachments/assets/402d11f7-a57c-4693-9638-1d18b8244faf)
-
----
-
-## 🧪 Sample Test Cases
-
-### PHPUnit – Unit Test Example
-
-**Testing model data insertion**
-
-```php
-use PHPUnit\Framework\TestCase;
-use App\Models\StoryModel;
-
-class StoryTest extends TestCase {
-    public function testStoryInsert() {
-        $story = new StoryModel();
-        $result = $story->addStory("Liberation War", "This is a historic story");
-
-        $this->assertTrue($result);
-    }
-}
+<hr>
+<h2>🎯 Conclusion</h2>
+<p>By using:</p>
+<ul>
+<li>
+<p><strong>PHPUnit</strong> → to verify isolated components</p>
+</li>
+<li>
+<p><strong>Codeception</strong> → to validate full system behavior</p>
+</li>
+</ul>
+<p>The project achieves:</p>
+<ul>
+<li>
+<p>✔ Higher stability</p>
+</li>
+<li>
+<p>✔ Better security</p>
+</li>
+<li>
+<p>✔ Scalable architecture</p>
+</li>
+<li>
+<p>✔ Real user flow validation</p>
+</li>
+<li>
+<p>✔ Production-ready confidence</p>
+</li>
+</ul>
+<p>This testing strategy ensures <strong>Soul of Bangladesh</strong> is not just functional — but <strong>engineering-solid</strong>.</p>
+<hr>
+<p>If you want this as:</p>
+<p>✅ A GitHub Wiki sidebar item<br>
+✅ A fully styled PDF in the same theme<br>
+✅ A README.md for the repository</p>
+<p>Just tell me! 😊</p></body></html><!--EndFragment-->
+</body>
+</html>
