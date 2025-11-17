@@ -12,15 +12,7 @@ One dedicated tool per test type was used to keep workflow clean and industry al
 
 ------------------------------------------------------------
 
-Tools Selected:
-
-Unit Testing:
-- Tool: PHPUnit
-- Purpose: Test individual components like controllers, models, functions
-
-Integration Testing:
-- Tool: Codeception
-- Purpose: Test full system flows (DB, API, forms, login, UI behavior, modules together)
+## 🧰 Tools Selected | **Testing Type** | **Tool Chosen** | **Purpose** | |------------------|------------------|-------------| | Unit Testing | PHPUnit | Test individual components like controllers, models, functions | | Integration Testing | Codeception | Test full system flows (DB, API, forms, login, UI behavior, modules working together) |
 
 ------------------------------------------------------------
 
