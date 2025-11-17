@@ -7,9 +7,10 @@ Testing Types Used: Unit Testing, Integration Testing
 ------------------------------------------------------------
 
 Introduction:
-To ensure Soul of Bangladesh is stable, modular, and user-ready, two structured testing methods were applied.
-One dedicated tool per test type was used to keep workflow clean and industry aligned.
-
+To ensure Soul of Bangladesh is stable, modular, and user-ready, two structured testing methods 
+were applied. 
+To keep the workflow clean and industry-aligned, one dedicated tool per test type was used 
+instead of multiple overlapping frameworks. 
 ------------------------------------------------------------
 
 Tools Selected:
@@ -60,17 +61,7 @@ Integration Testing (Codeception):
 
 Project Testing Folder Structure:
 
-SoulOfBangladesh/
-├── tests/
-│   ├── Unit/                # PHPUnit tests
-│   │   └── StoryTest.php
-│   ├── Integration/         # Codeception tests
-│   │   └── StoryCest.php
-├── vendor/
-├── app/
-├── public/
-├── codeception.yml
-└── phpunit.xml
+<img width="227" height="245" alt="image" src="https://github.com/user-attachments/assets/8826ebf8-3e81-4859-a583-7e3ad1dd11bf" />
 
 ------------------------------------------------------------
 
