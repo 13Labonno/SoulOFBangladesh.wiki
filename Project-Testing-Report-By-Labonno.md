@@ -14,25 +14,26 @@ To keep the workflow clean and industry-aligned, one dedicated tool per test typ
 
 ---
 
-
 ## 🧰 Tools Selected
 
-| **Testing Type** | **Tool Chosen** | **Purpose** |
-|------------------|------------------|-------------|
-| Unit Testing | PHPUnit | Test individual components like controllers, models, functions |
-| Integration Testing | Codeception | Test full system flows (DB, API, forms, login, UI behavior, modules working together) |
+| **Testing Type**      | **Tool Chosen** | **Purpose**                                                                 |
+|-----------------------|-----------------|-----------------------------------------------------------------------------|
+| Unit Testing          | PHPUnit         | Test individual components like controllers, models, functions             |
+| Integration Testing   | Codeception     | Test full system flows (DB, API, forms, login, UI behavior, modules working together) |
 
 ---
 
 ## ⚙️ Why These Tools?
 
 ### ✅ Why PHPUnit for Unit Testing?
+
 1. Industry standard for PHP apps  
 2. Perfectly fits MVC component testing  
 3. Supports mock objects  
 4. Fast, lightweight, and automation-friendly  
 
 ### 🔄 Why Codeception for Integration Testing?
+
 1. Built specifically for integration & system testing  
 2. Can test DB, APIs, UI, Forms, Auth together  
 3. Simulates real user behavior  
@@ -44,32 +45,36 @@ To keep the workflow clean and industry-aligned, one dedicated tool per test typ
 ## 🔍 What Was Tested
 
 ### 🧩 Unit Testing (PHPUnit)
-| **Component** | **Purpose** |
-|---------------|-------------|
-| Controllers | Validate request handling |
-| Models | Ensure correct DB queries |
-| Helper functions | Validate logic & return values |
-| Form validation | Check input processing |
+
+| **Component**     | **Purpose**                  |
+|-------------------|-----------------------------|
+| Controllers       | Validate request handling   |
+| Models            | Ensure correct DB queries   |
+| Helper functions  | Validate logic & return values |
+| Form validation   | Check input processing      |
 
 ### 🔗 Integration Testing (Codeception)
-| **Scenario** | **Test Goal** |
-|--------------|---------------|
-| Login → Dashboard | Correct authentication flow |
-| Story Submission | Save to DB & reflect on UI |
-| Comments & Reactions | Multi-module interaction |
-| Admin Panel | Restricted actions & DB updates |
-| Full request cycles | Controller → Model → DB → Response |
+
+| **Scenario**         | **Test Goal**                          |
+|----------------------|----------------------------------------|
+| Login → Dashboard    | Correct authentication flow            |
+| Story Submission     | Save to DB & reflect on UI             |
+| Comments & Reactions | Multi-module interaction               |
+| Admin Panel          | Restricted actions & DB updates        |
+| Full request cycles  | Controller → Model → DB → Response     |
 
 ---
 
 ## 📁 Project Testing Folder Structure
-<img width="379" height="427" alt="image" src="https://github.com/user-attachments/assets/402d11f7-a57c-4693-9638-1d18b8244faf" />
+
+![Project Testing Folder Structure](https://github.com/user-attachments/assets/402d11f7-a57c-4693-9638-1d18b8244faf)
 
 ---
 
 ## 🧪 Sample Test Cases
 
 ### PHPUnit – Unit Test Example
+
 **Testing model data insertion**
 
 ```php
@@ -84,61 +89,3 @@ class StoryTest extends TestCase {
         $this->assertTrue($result);
     }
 }
----
----
- ##Codeception – Integration Test Example 
-
-
-class StoryCest {
-    public function submitStoryTest(IntegrationTester $I) {
-        $I->amOnPage('/submit-story');
-        $I->fillField('title', 'Language Movement 1952');
-        $I->fillField('description', 'Historic moment for Bangladesh');
-        $I->click('Submit');
-
-        $I->seeInDatabase('stories', [
-            'title' => 'Language Movement 1952'
-        ]);
-
-        $I->see('Story Submitted Successfully');
-    }
-}
----
----
-
-## ▶️ Command Setup to Run Tests
-
-### Run PHPUnit (Unit Tests)
-```bash
-./vendor/bin/phpunit tests/Unit
-
-### Run Codeception (Integration Tests)
-
-./vendor/bin/codecept run integration
-
-
----
-## ✨ Benefits Achieved in the Project
-
-| Benefit | Impact on Soul of Bangladesh |
-| :--- | :--- |
-| **Bug-free components** | No broken models/controllers |
-| **Stable system workflows** | Smooth login, posts, admin actions |
-| **Secure database handling** | Clean validated data |
-| **Real-world user simulation** | Tests behave like real users |
-| **Scalable codebase** | Easy to expand features |
----
-## 🎯 Conclusion
-
-By using:
-* **PHPUnit** $\rightarrow$ to verify isolated components
-* **Codeception** $\rightarrow$ to validate full system behavior
-
-The project reaches:
-* ☑ Higher stability
-* ☑ Better security
-* ☑ Scalable architecture
-* ☑ Real user flow validation
-* ☑ Production-ready confidence
-
-This testing strategy ensures *Soul of Bangladesh* is not just functional, but **engineering-solid**.
