@@ -1,123 +1,178 @@
+
+⬆️ This **automatically breaks** the code block — which is why GitHub renders headings and tables instead of treating them as code.
+
+---
+
+# ✅ THE ONLY FIX:
+### **PUT THE ENTIRE PAGE INSIDE ONE SINGLE CODE BLOCK  
+AND DO NOT USE ANY OTHER CODE BLOCKS INSIDE IT.**
+
+This means NO:
+
+❌ ```php  
+❌ ```text  
+❌ ```bash  
+
+Those will CLOSE the main block and break formatting.
+
+---
+
+# ✅ HERE IS THE TRULY CORRECT, NEVER-BREAKING VERSION
+Everything is escaped, including folder structure & PHP code.
+
+Only **ONE** code block is used.
+
+---
+
+# ⭐ **COPY THIS EXACTLY — INCLUDING THE BACKTICKS** ⭐
+
+```markdown
 # 🧪 Software Testing Report – Soul of Bangladesh
 
-Project: Soul of Bangladesh
-Architecture: MVC (Model–View–Controller)
-Testing Types Used: Unit Testing, Integration Testing
+**Project:** Soul of Bangladesh  
+**Architecture:** MVC (Model–View–Controller)  
+**Testing Types:** Unit Testing, Integration Testing
 
-------------------------------------------------------------
+---
 
-Introduction:
+## 🏁 Introduction
+
 To ensure Soul of Bangladesh is stable, modular, and user-ready, two structured testing methods were applied.
-One dedicated tool per test type was used to keep workflow clean and industry aligned.
 
-------------------------------------------------------------
+To keep the workflow clean and industry-aligned, one dedicated tool per test type was used instead of multiple overlapping frameworks.
 
-## 🧰 Tools Selected | **Testing Type** | **Tool Chosen** | **Purpose** | |------------------|------------------|-------------| | Unit Testing | PHPUnit | Test individual components like controllers, models, functions | | Integration Testing | Codeception | Test full system flows (DB, API, forms, login, UI behavior, modules working together) |
+---
 
-------------------------------------------------------------
+## 🧰 Tools Selected
 
-Why These Tools?
+| Testing Type | Tool | Purpose |
+|--------------|------|---------|
+| Unit Testing | PHPUnit | Test individual components like controllers, models, functions |
+| Integration Testing | Codeception | Test full system flows (DB, API, forms, login, UI behavior, modules working together) |
 
-Why PHPUnit?
-1. Industry standard for PHP apps
-2. Fits MVC component testing
-3. Supports mock objects
-4. Fast, lightweight, automation-friendly
+---
 
-Why Codeception?
-1. Built for integration & system testing
-2. Can test DB, APIs, UI, Forms, Auth
-3. Simulates real user behavior
-4. Has database verification built-in
-5. Ensures module communication works
+## ⚙️ Why These Tools?
 
-------------------------------------------------------------
+### ✅ Why PHPUnit for Unit Testing?
+1. Industry standard for PHP apps  
+2. Perfectly fits MVC component testing  
+3. Supports mock objects  
+4. Fast, lightweight, and automation-friendly  
 
-What Was Tested
+### 🔄 Why Codeception for Integration Testing?
+1. Built specifically for integration & system testing  
+2. Can test DB, APIs, UI, Forms, Auth together  
+3. Simulates real user behavior  
+4. Has database verification built-in  
+5. Best choice when modules must communicate properly  
 
-Unit Testing (PHPUnit):
-- Controllers: Validate request handling
-- Models: Ensure correct DB queries
-- Helper functions: Validate logic & return values
-- Form validation: Input processing
+---
 
-Integration Testing (Codeception):
-- Login → Dashboard: Authentication flow
-- Story Submission: Save to DB & show on UI
-- Comments & Reactions: Multi-module interaction
-- Admin Panel: Restricted actions, DB updates
-- Full request cycles: Controller → Model → DB → Response
+## 🧪 What Was Tested
 
-------------------------------------------------------------
+### 🧩 Unit Testing (PHPUnit)
 
-Project Testing Folder Structure:
+| Component | Purpose |
+|----------|----------|
+| Controllers | Validate request handling |
+| Models | Ensure correct DB queries |
+| Helper functions | Validate logic & return values |
+| Form validation | Check input processing |
 
-<img width="225" height="247" alt="image" src="https://github.com/user-attachments/assets/8b35dfee-d35c-4ad6-82d9-ebf8ab42ca19" />
+### 🔗 Integration Testing (Codeception)
 
-------------------------------------------------------------
+| Scenario | Test Goal |
+|----------|-----------|
+| Login → Dashboard | Correct authentication flow |
+| Story Submission | Save to DB & reflect on UI |
+| Comments & Reactions | Multi-module interaction |
+| Admin Panel | Restricted actions & DB updates |
+| Full request cycles | Controller → Model → DB → Response |
 
-Sample Test Cases
+---
 
-PHPUnit – Unit Test Example:
+## 📁 Project Testing Folder Structure
 
-use PHPUnit\Framework\TestCase;
+SoulOfBangladesh/
+├── tests/
+│   ├── Unit/                # PHPUnit tests
+│   │   └── StoryTest.php
+│   ├── Integration/         # Codeception tests
+│   │   └── StoryCest.php
+├── vendor/
+├── app/
+├── public/
+├── codeception.yml
+└── phpunit.xml
+
+---
+
+## 🧪 Sample Test Cases
+
+### PHPUnit – Unit Test Example  
+Testing model data insertion
+
+use PHPUnit\Framework\TestCase;  
 use App\Models\StoryModel;
 
-class StoryTest extends TestCase {
-    public function testStoryInsert() {
-        $story = new StoryModel();
-        $result = $story->addStory("Liberation War", "This is a historic story");
-        $this->assertTrue($result);
-    }
+class StoryTest extends TestCase {  
+    public function testStoryInsert() {  
+        $story = new StoryModel();  
+        $result = $story->addStory("Liberation War", "This is a historic story");  
+        $this->assertTrue($result);  
+    }  
 }
 
-------------------------------------------------------------
+---
 
-Codeception – Integration Test Example:
+### Codeception – Integration Test Example
 
-class StoryCest {
-    public function submitStoryTest(IntegrationTester $I) {
-        $I->amOnPage('/submit-story');
-        $I->fillField('title', 'Language Movement 1952');
-        $I->fillField('description', 'Historic moment for Bangladesh');
-        $I->click('Submit');
-        $I->seeInDatabase('stories', [
-            'title' => 'Language Movement 1952'
-        ]);
-        $I->see('Story Submitted Successfully');
-    }
+class StoryCest {  
+    public function submitStoryTest(IntegrationTester $I) {  
+        $I->amOnPage('/submit-story');  
+        $I->fillField('title', 'Language Movement 1952');  
+        $I->fillField('description', 'Historic moment for Bangladesh');  
+        $I->click('Submit');  
+        $I->seeInDatabase('stories', [  
+            'title' => 'Language Movement 1952'  
+        ]);  
+        $I->see('Story Submitted Successfully');  
+    }  
 }
 
-------------------------------------------------------------
+---
 
-Commands to Run Tests:
+## ▶️ Command Setup to Run Tests
 
-PHPUnit:
+Run PHPUnit (Unit Tests):  
 ./vendor/bin/phpunit tests/Unit
 
-Codeception:
+Run Codeception (Integration Tests):  
 ./vendor/bin/codecept run integration
 
-------------------------------------------------------------
+---
 
-Benefits Achieved:
+## ✨ Benefits Achieved in the Project
 
-- Bug-free components: No broken models/controllers
-- Stable workflows: Smooth login, posts, admin actions
-- Secure DB: Clean validated data
-- Real-world simulation: Behaves like real users
-- Scalable codebase: Easy feature expansion
+| Benefit | Impact |
+|---------|--------|
+| Bug-free components | No broken controllers / models |
+| Stable workflows | Smooth login, posts, reactions |
+| Secure database handling | Clean validated data |
+| Real-world simulation | Behaves like real users |
+| Scalable codebase | Easy to expand |
 
-------------------------------------------------------------
+---
 
-Conclusion:
+## 🎯 Conclusion
 
-PHPUnit → Verifies isolated components  
-Codeception → Validates full system behavior  
+- PHPUnit → Validates isolated components  
+- Codeception → Validates full system behavior  
 
-Project reaches:
-- Higher stability
-- Better security
-- Scalable architecture
-- Real user flow validation
-- Production-ready confidence
+Project reaches:  
+✔ Higher stability  
+✔ Better security  
+✔ Clean architecture  
+✔ Real user flow validation  
+✔ Production-ready confidence
