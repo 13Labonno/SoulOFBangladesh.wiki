@@ -60,17 +60,7 @@ Integration Testing (Codeception):
 
 Project Testing Folder Structure:
 
-SoulOfBangladesh/
-├── tests/
-│   ├── Unit/                # PHPUnit tests
-│   │   └── StoryTest.php
-│   ├── Integration/         # Codeception tests
-│   │   └── StoryCest.php
-├── vendor/
-├── app/
-├── public/
-├── codeception.yml
-└── phpunit.xml
+<img width="225" height="247" alt="image" src="https://github.com/user-attachments/assets/8b35dfee-d35c-4ad6-82d9-ebf8ab42ca19" />
 
 ------------------------------------------------------------
 
