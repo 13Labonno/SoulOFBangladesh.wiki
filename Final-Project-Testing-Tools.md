@@ -118,7 +118,7 @@ $I->see('Story Submitted Successfully');
 }
 }
 ```
-# Command Setup to Run Tests 
+## Command Setup to Run Tests 
 
 ### Run PHPUnit (Unit Tests) 
 <code>./vendor/bin/phpunit tests/Unit</code>
