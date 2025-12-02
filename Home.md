@@ -28,3 +28,12 @@ A platform showcasing Bangladesh’s **history, festivals, heritage sites, river
 
 ---
 
+###  Our Development Approach — Using the Scrum Framework 
+
+We built this project using the Scrum agile method to keep the workflow fast, flexible, and team-driven.
+
+### What Scrum means for our project: 
+* Work is divided into '''short sprints''', allowing us to deliver features step-by-step.
+* Regular '''stand-up meetings''' ensured quick problem-solving and smooth team communication.
+* '''Sprint reviews''' & '''retrospectives''' helped us refine ideas, fix issues early, and keep improving.
+* Scrum made the entire development process '''more organized, adaptable, and efficient''', helping us deliver a richer cultural platform in less time.
